@@ -10,7 +10,7 @@ media:
     label: Voice memos
     input: src/media/memos
     output: /media/memos
-    categories: [audio]
+    extensions: [m4a, mp3, wav, aac, ogg, mp4, webm]
     rename: safe
 
 content:
@@ -51,7 +51,7 @@ content:
         type: file
         options:
           media: memos
-          categories: [audio]
+          extensions: [m4a, mp3, wav, aac, ogg, mp4, webm]
       - name: featured
         label: Show large at the top of the homepage
         type: boolean
@@ -130,7 +130,7 @@ content:
         type: file
         options:
           media: memos
-          categories: [audio]
+          extensions: [m4a, mp3, wav, aac, ogg, mp4, webm]
       - name: kind
         label: Kind
         type: select
