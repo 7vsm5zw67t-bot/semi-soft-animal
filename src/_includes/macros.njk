@@ -33,7 +33,6 @@
 
 {% macro readRow(item) %}
 <div class="read-row">
-<span class="kind cap">{{ item.data.kind or "Book" }}</span>
 <div class="text">
 {% if item.data.quote %}
 <h3 class="quote"><em>&ldquo;{{ item.data.quote | replace(r/^["“”\s]+|["“”\s]+$/g, "") }}&rdquo;</em></h3>
