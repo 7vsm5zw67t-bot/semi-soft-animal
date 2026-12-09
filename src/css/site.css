@@ -36,7 +36,7 @@ h1, h2, h3, p, figure, blockquote { margin: 0; }
 
 main { display: flex; flex-direction: column; gap: 88px; padding-top: 72px; }
 .opening { display: flex; flex-direction: column; align-items: center; gap: 28px; text-align: center; }
-.opening .intro { font-family: var(--display); font-style: italic; font-size: clamp(28px, 4vw, 44px); line-height: 1.2; max-width: 20ch; text-wrap: balance; }
+.opening .intro { font-family: var(--display); font-style: italic; font-weight: 400; font-size: clamp(18px, 2vw, 22px); line-height: 1.45; max-width: 34ch; text-wrap: balance; }
 .opening .hero { width: 100%; max-width: 520px; padding-top: 10px; }
 
 .section-head { display: flex; align-items: center; gap: 24px; }
