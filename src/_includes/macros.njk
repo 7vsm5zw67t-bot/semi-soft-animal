@@ -35,8 +35,14 @@
 <div class="read-row">
 <span class="kind cap">{{ item.data.kind or "Book" }}</span>
 <div class="text">
+{% if item.data.quote %}
+<h3 class="quote"><em>&ldquo;{{ item.data.quote | replace(r/^["“”\s]+|["“”\s]+$/g, "") }}&rdquo;</em></h3>
+<p class="source">{% if item.data.author %}{{ item.data.author }}, {% endif %}<em>{{ item.data.title }}</em></p>
+{% else %}
 <h3><em>{{ item.data.title }}</em>{% if item.data.author %}, {{ item.data.author }}{% endif %}</h3>
+{% endif %}
 {% if item.data.note %}<p>{{ item.data.note }}</p>{% endif %}
+{{ memo(item.data.memo) }}
 </div>
 {% if item.data.link %}<a class="cap" href="{{ item.data.link }}">Find it</a>{% endif %}
 </div>
