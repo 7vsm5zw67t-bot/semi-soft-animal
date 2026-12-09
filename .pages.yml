@@ -169,7 +169,10 @@ content:
         label: About page text
         type: text
       - name: footer_line
-        label: Line above the Subscribe button
+        label: Line at the bottom of every page
+        type: string
+      - name: email
+        label: Email address shown under that line (links to a new email)
         type: string
       - name: substack
         label: Subscribe link
