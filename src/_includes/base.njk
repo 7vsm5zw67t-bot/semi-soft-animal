@@ -13,7 +13,7 @@
 <body>
 <div class="page"><div class="wrap">
 <header class="masthead">
-<a class="name" href="/">{{ site.title }}</a>
+{% if page.url == "/" %}<span class="name">{{ site.title }}</span>{% else %}<a class="name" href="/">{{ site.title }}</a>{% endif %}
 <nav class="cap" aria-label="Sections">
 {%- for item in [["Photos","/photos/"],["Words","/words/"],["Reading","/reading/"],["About","/about/"]] %}
 <a href="{{ item[1] }}"{% if page.url and page.url.startsWith(item[1]) %} aria-current="page"{% endif %}>{{ item[0] }}</a>
