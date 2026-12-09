@@ -3,9 +3,11 @@ layout: base.njk
 title: The Seed
 permalink: /the-seed/
 ---
+{% import "macros.njk" as m %}
 <article class="poem" style="margin-top: 0">
 <h1 class="poem-title">Ode on a Grecian Urn</h1>
 <p class="cap muted">John Keats, 1819</p>
+{{ m.memo(site.seed_memo) }}
 
 <p class="stanza">Thou still unravish&rsquo;d bride of quietness,
     Thou foster-child of silence and slow time,
