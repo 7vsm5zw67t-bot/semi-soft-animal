@@ -7,7 +7,7 @@
 <meta name="description" content="{{ description or site.intro }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600&family=Tenor+Sans&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Figtree:wght@300;400;600&display=swap">
 <link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
@@ -15,7 +15,7 @@
 <header class="masthead">
 <a class="name" href="/">{{ site.title }}</a>
 <nav class="cap" aria-label="Sections">
-{%- for item in [["Photos","/photos/"],["Words","/words/"],["Reads","/reads/"],["About","/about/"]] %}
+{%- for item in [["Photos","/photos/"],["Words","/words/"],["Reading","/reading/"],["About","/about/"]] %}
 <a href="{{ item[1] }}"{% if page.url and page.url.startsWith(item[1]) %} aria-current="page"{% endif %}>{{ item[0] }}</a>
 {%- endfor %}
 </nav>
