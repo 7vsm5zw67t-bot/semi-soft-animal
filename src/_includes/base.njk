@@ -15,7 +15,7 @@
 <header class="masthead">
 {% if page.url == "/" %}<span class="name">{{ site.title }}</span>{% else %}<a class="name" href="/">{{ site.title }}</a>{% endif %}
 <nav class="cap" aria-label="Sections">
-{%- for item in [["Flower Stories","/photos/","photos"],["Words","/words/","words"],["Reading","/reading/","reads"],["The Seed","/the-seed/",""],["About","/about/",""]] %}
+{%- for item in [["Flower Stories","/flower-stories/","photos"],["Words","/words/","words"],["Reading","/reading/","reads"],["The Seed","/the-seed/",""],["About","/about/",""]] %}
 {%- if not item[2] or collections[item[2]].length %}
 <a href="{{ item[1] }}"{% if page.url and page.url.startsWith(item[1]) %} aria-current="page"{% endif %}>{{ item[0] }}</a>
 {%- endif %}
