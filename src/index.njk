@@ -14,7 +14,7 @@ layout: base.njk
 
 {% if collections.photos.length > 1 %}
 <section>
-<div class="section-head" style="margin-bottom: 40px"><h2>Flower stories</h2><a class="cap" href="/photos/">More flower stories</a></div>
+<div class="section-head" style="margin-bottom: 40px"><h2>Flower stories</h2><a class="cap" href="/flower-stories/">More flower stories</a></div>
 <div class="photo-grid three">
 {% set shown = 0 %}
 {% for item in collections.photos %}{% if item != featured and shown < 3 %}{{ m.photo(item) }}{% set shown = shown + 1 %}{% endif %}{% endfor %}
