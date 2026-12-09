@@ -34,10 +34,11 @@ h1, h2, h3, p, figure, blockquote { margin: 0; }
 .masthead nav a { text-decoration: none; padding: 14px 0; }
 .masthead nav a[aria-current="page"] { color: var(--accent); }
 
-main { display: flex; flex-direction: column; gap: 88px; padding-top: 72px; }
+main { display: flex; flex-direction: column; gap: 88px; padding-top: 50px; }
 .opening { display: flex; flex-direction: column; align-items: center; gap: 28px; text-align: center; }
-.opening .intro { font-family: var(--display); font-style: italic; font-weight: 400; font-size: clamp(18px, 2vw, 22px); line-height: 1.45; max-width: 34ch; text-wrap: balance; }
-.opening .hero { width: 100%; max-width: 520px; padding-top: 10px; }
+/* The space above the opening line (menu to line) matches the space below it (line to photo). */
+.opening .intro { font-family: var(--display); font-style: italic; font-weight: 400; font-size: clamp(23px, 2.6vw, 29px); line-height: 1.4; max-width: 30ch; text-wrap: balance; margin-bottom: 36px; }
+.opening .hero { width: 100%; max-width: 520px; }
 
 .section-head { display: flex; align-items: center; gap: 24px; }
 .section-head::after { content: ""; flex: 1; height: 1px; background: var(--line); order: 1; }
