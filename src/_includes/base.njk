@@ -25,9 +25,10 @@
 <main>
 {{ content | safe }}
 </main>
-{% if site.footer_line or site.substack or site.location %}
+{% if site.footer_line or site.email or site.substack or site.location %}
 <footer class="site">
 {% if site.footer_line %}<p>{{ site.footer_line }}</p>{% endif %}
+{% if site.email %}<a class="email" href="mailto:{{ site.email | trim }}">{{ site.email | trim }}</a>{% endif %}
 {% if site.substack %}<a class="button cap" href="{{ site.substack }}">Subscribe</a>{% endif %}
 {% if site.location %}<span class="cap muted">{{ site.location }}</span>{% endif %}
 </footer>
