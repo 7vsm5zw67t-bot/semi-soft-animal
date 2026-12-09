@@ -24,7 +24,7 @@ layout: base.njk
 
 {% if collections.reads.length %}
 <section>
-<div class="section-head"><h2>Reading</h2><a class="cap" href="/reading/">All reading</a></div>
+<div class="section-head"><h2>Reading</h2><a class="cap" href="/reading/">More recent reads</a></div>
 {% for item in collections.reads | limit(3) %}{{ m.readRow(item) }}{% endfor %}
 </section>
 {% endif %}
