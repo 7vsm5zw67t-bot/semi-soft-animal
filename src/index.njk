@@ -12,20 +12,19 @@ layout: base.njk
 {% endif %}
 </section>
 
+{% if collections.photos.length > 1 %}
 <section>
-<div class="section-head"><h2>Words</h2><a class="cap" href="/words/">All words</a></div>
-{% for item in collections.words | limit(3) %}{{ m.wordRow(item) }}{% else %}<p class="empty">Nothing here yet.</p>{% endfor %}
-</section>
-
-<section>
-<div class="section-head" style="margin-bottom: 32px"><h2>Photos</h2><a class="cap" href="/photos/">All photos</a></div>
+<div class="section-head" style="margin-bottom: 40px"><h2>Photos</h2><a class="cap" href="/photos/">All photos</a></div>
 <div class="photo-grid three">
 {% set shown = 0 %}
 {% for item in collections.photos %}{% if item != featured and shown < 3 %}{{ m.photo(item) }}{% set shown = shown + 1 %}{% endif %}{% endfor %}
 </div>
 </section>
+{% endif %}
 
+{% if collections.reads.length %}
 <section>
-<div class="section-head"><h2>Favorite reads</h2><a class="cap" href="/reads/">All reads</a></div>
-{% for item in collections.reads | limit(3) %}{{ m.readRow(item) }}{% else %}<p class="empty">Nothing here yet.</p>{% endfor %}
+<div class="section-head"><h2>Reading</h2><a class="cap" href="/reading/">All reading</a></div>
+{% for item in collections.reads | limit(3) %}{{ m.readRow(item) }}{% endfor %}
 </section>
+{% endif %}
