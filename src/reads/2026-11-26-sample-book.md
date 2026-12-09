@@ -1,10 +1,7 @@
 ---
-title: Sample book title
-author: Author Name
+title: "\"I am more alive than all the world\" "
+author: Annie Dillard, Pilgrim at Tinker Creek
 kind: Book
 shelf: Reading now
-note: One or two lines on why you return to it.
-link: ""
 date: 2026-11-26
 ---
-
