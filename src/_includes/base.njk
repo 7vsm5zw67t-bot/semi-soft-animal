@@ -23,11 +23,13 @@
 <main>
 {{ content | safe }}
 </main>
+{% if site.footer_line or site.substack or site.location %}
 <footer class="site">
 {% if site.footer_line %}<p>{{ site.footer_line }}</p>{% endif %}
 {% if site.substack %}<a class="button cap" href="{{ site.substack }}">Subscribe</a>{% endif %}
 {% if site.location %}<span class="cap muted">{{ site.location }}</span>{% endif %}
 </footer>
+{% endif %}
 </div></div>
 <script src="/js/memo.js?v={{ build.id }}" defer></script>
 </body>
