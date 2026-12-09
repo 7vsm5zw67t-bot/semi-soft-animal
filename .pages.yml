@@ -114,12 +114,23 @@ content:
         order: desc
     fields:
       - name: title
-        label: Title
+        label: Title of the book or piece
         type: string
         required: true
       - name: author
         label: Author
         type: string
+      - name: quote
+        label: Quote (optional)
+        description: A line from it, without quotation marks. Shown large, with the author and title on the line below.
+        type: text
+      - name: memo
+        label: Voice memo (optional)
+        description: A recording of you talking about it. Phone recordings (m4a) work as they are.
+        type: file
+        options:
+          media: memos
+          categories: [audio]
       - name: kind
         label: Kind
         type: select
