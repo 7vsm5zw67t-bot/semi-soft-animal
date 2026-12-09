@@ -168,9 +168,6 @@ content:
       - name: about
         label: About page text
         type: text
-      - name: seed_note
-        label: Line under the title on The Seed page (optional)
-        type: string
       - name: footer_line
         label: Line above the Subscribe button
         type: string
