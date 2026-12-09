@@ -168,6 +168,13 @@ content:
       - name: about
         label: About page text
         type: text
+      - name: seed_memo
+        label: Voice memo for The Seed page (optional)
+        description: A recording of you talking about the poem. Appears under the title on The Seed.
+        type: file
+        options:
+          media: memos
+          extensions: [m4a, mp3, wav, aac, ogg, mp4, webm]
       - name: footer_line
         label: Line at the bottom of every page
         type: string
