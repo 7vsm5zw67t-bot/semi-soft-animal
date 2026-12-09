@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Figtree:wght@300;400;600&display=swap">
-<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/site.css?v={{ build.id }}">
 </head>
 <body>
 <div class="page"><div class="wrap">
@@ -29,6 +29,6 @@
 {% if site.location %}<span class="cap muted">{{ site.location }}</span>{% endif %}
 </footer>
 </div></div>
-<script src="/js/memo.js" defer></script>
+<script src="/js/memo.js?v={{ build.id }}" defer></script>
 </body>
 </html>
