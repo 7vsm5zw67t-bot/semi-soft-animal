@@ -131,11 +131,6 @@ content:
         options:
           media: memos
           extensions: [m4a, mp3, wav, aac, ogg, mp4, webm]
-      - name: kind
-        label: Kind
-        type: select
-        options:
-          values: [Book, Article, Newsletter, Poem, Other]
       - name: shelf
         label: Shelf
         type: select
