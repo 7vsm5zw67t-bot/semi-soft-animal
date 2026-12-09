@@ -1,10 +1,10 @@
 ---
 layout: base.njk
-title: Favorite reads
-permalink: /reads/
+title: Reading
+permalink: /reading/
 ---
 {% import "macros.njk" as m %}
-<div class="page-title"><h1>Favorite reads</h1></div>
+<div class="page-title"><h1>Reading</h1></div>
 {% set now = collections.reads | where("shelf", "Reading now") %}
 {% set always = collections.reads | where("shelf", "Always recommending") %}
 {% if now.length %}
