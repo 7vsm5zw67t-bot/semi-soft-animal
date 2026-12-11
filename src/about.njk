@@ -4,4 +4,14 @@ title: About
 permalink: /about/
 ---
 <div class="page-title"><h1>About</h1></div>
-<div class="prose" style="margin: 0 auto; white-space: pre-line; text-align: center; text-wrap: balance">{{ site.about | trim }}</div>
+<div class="prose" style="margin: 0 auto; text-align: center; text-wrap: balance">
+{%- for line in (site.about | trim).split("\n") -%}
+{%- set l = line | trim -%}
+{%- if l.toLowerCase().startsWith("for ever") or l.toLowerCase().startsWith("forever") -%}
+<a class="seed-link" href="/the-seed/">{{ l }}</a>
+{%- else -%}
+{{ l }}
+{%- endif -%}
+{%- if not loop.last %}<br>{% endif -%}
+{%- endfor -%}
+</div>
