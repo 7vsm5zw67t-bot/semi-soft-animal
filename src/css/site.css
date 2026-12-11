@@ -70,6 +70,7 @@ article.post { display: flex; flex-direction: column; align-items: center; gap: 
 .prose blockquote { font-family: var(--display); font-style: italic; font-size: 28px; line-height: 1.32; color: var(--accent); text-align: center; text-wrap: balance; margin: 48px 0; }
 .prose img { margin: 44px 0 0; }
 .prose strong { font-weight: 600; }
+.prose .seed-link { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
 .post-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; padding-top: 30px; border-top: 1px solid var(--line); }
 .post-nav a { text-decoration: none; display: flex; flex-direction: column; gap: 8px; max-width: 46%; }
 .post-nav a.next { text-align: right; margin-left: auto; }
